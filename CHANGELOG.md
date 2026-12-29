@@ -8,6 +8,29 @@
 
 
 
+
+## 2.8.0 (2026-12-29)
+
+##### Added
+- You can now customize or hide the large icon shown in push notifications.
+  - `setNotificationLargeIcon(int)`: set by drawable resource ID
+  - `setNotificationLargeIcon(String)`: set by drawable resource name
+  - `hideNotificationLargeIcon()`: hide the large icon
+
+##### Changed
+- `setNotificationIcon(int)` now indicates that it accepts drawable resources only.
+
+##### Fixed
+- Improved an issue where the app could respond slowly during SDK initialization in some environments.
+- Initialization logs are now printed from the first app launch when SDK logging is enabled.
+
+##### Security
+- Strengthened the connection policy for push image downloads. Redirects from HTTPS to HTTP are not followed, so we recommend using HTTPS image URLs.
+
+##### Enhancement
+- Reduced network requests during SDK initialization.
+- Improved network connection efficiency.
+- Reduced memory and data usage when displaying push images.
 ## 2.7.5 (2026-11-26)
 
 ##### Security
@@ -325,6 +348,29 @@ new DfineryConfig.Builder()
 
 
 
+
+## 2.8.0 (2026-12-29)
+
+##### 추가됨
+- 푸시 알림에 표시되는 큰 아이콘(Large Icon)을 원하는 이미지로 바꾸거나 숨길 수 있습니다.
+  - `setNotificationLargeIcon(int)`: drawable 리소스 ID로 지정
+  - `setNotificationLargeIcon(String)`: drawable 리소스 이름으로 지정
+  - `hideNotificationLargeIcon()`: 큰 아이콘 숨김
+
+##### 변경됨
+- `setNotificationIcon(int)`에 drawable 리소스만 사용할 수 있음을 명시했습니다.
+
+##### 고쳐짐
+- 일부 환경에서 SDK 초기화 중 앱 응답이 지연될 수 있는 현상을 개선했습니다.
+- SDK 로그를 사용하는 경우, 앱을 처음 실행할 때부터 초기화 로그가 출력됩니다.
+
+##### 보안
+- 푸시 이미지 다운로드의 연결 정책을 강화했습니다. HTTPS에서 HTTP로 이동하는 리다이렉트는 허용하지 않으므로, 이미지 URL은 HTTPS 사용을 권장합니다.
+
+##### 개선
+- SDK 초기화 시 발생하는 네트워크 요청을 줄였습니다.
+- 네트워크 연결 효율을 개선했습니다.
+- 푸시 이미지 표시에 사용되는 메모리와 데이터 사용량을 줄였습니다.
 ## 2.7.5 (2026-11-26)
 
 ##### 보안
